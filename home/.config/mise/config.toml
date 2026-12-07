@@ -23,4 +23,4 @@ idiomatic_version_file_enable_tools = ["node", "pnpm", "rust"]
 
 [dotfiles]
 "~" = { source = "~/dev/dotfiles/home", mode = "symlink-each" }
-"~/.agents/skills" = { source = "~/dev/skills", mode = "symlink" }
+"~/.agents/skills" = { source = "~/dev/skills/skills", mode = "symlink-each" }
