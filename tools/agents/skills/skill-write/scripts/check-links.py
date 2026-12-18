@@ -32,7 +32,7 @@ def main() -> int:
     ).resolve()
     files = sorted(root.rglob("*.md"))
     anchors = {
-        f: {slug(m.group(1)) for m in HEADING.finditer(strip_code(f.read_text()))}
+        f.resolve(): {slug(m.group(1)) for m in HEADING.finditer(strip_code(f.read_text()))}
         for f in files
     }
 
@@ -43,7 +43,7 @@ def main() -> int:
             if re.match(r"^[a-z][a-z0-9+.-]*:", target):
                 continue  # http:, mailto:, etc.
             path, _, anchor = target.partition("#")
-            dest = (f.parent / path).resolve() if path else f
+            dest = ((f.parent / path) if path else f).resolve()
             if not dest.exists():
                 broken.append(f"{f.relative_to(root)}: missing file {target}")
             elif (
