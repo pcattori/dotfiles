@@ -1,9 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.0",
   "theme": "rose-pine",
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6.2-sol",
-  "defaultThinkingLevel": "medium",
   "defaultTools": [
     "+codemode"
   ],
@@ -12,8 +8,5 @@
     "npm:@plannotator/pi-extension",
     "npm:@ff-labs/pi-fff",
     "npm:pi-web-access"
-  ],
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.47.0"
-  }
+  ]
 }
