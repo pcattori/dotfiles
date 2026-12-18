@@ -1,2 +1,6 @@
 [bootstrap.packages]
 "brew:antidote" = "latest"
+
+[dotfiles]
+"~/.zshrc" = "zshrc"
+"~/.zsh/zmv.zsh" = "zmv.zsh"
