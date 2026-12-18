@@ -1,5 +1,13 @@
 [dotfiles]
-"~/.agents/skills" = { source = "~/dev/agents/skills", mode = "symlink-each" }
-"~/.agents/references" = { source = "~/dev/agents/references", mode = "symlink-each" }
-"~/.codex/AGENTS.md" = { source = "~/dev/agents/AGENTS.md", mode = "symlink" }
-"~/.pi/agent/AGENTS.md" = { source = "~/dev/agents/AGENTS.md", mode = "symlink" }
+"~/.codex/AGENTS.md" = "~/.config/mise/conf.d/agents/AGENTS.md"
+"~/.pi/agent/AGENTS.md" = "~/.config/mise/conf.d/agents/AGENTS.md"
+
+[dotfile_groups.agent-skills]
+root = "~/.config/mise/conf.d/agents/skills"
+target = "~/.agents/skills"
+mode = "symlink-each"
+
+[dotfile_groups.agent-references]
+root = "~/.config/mise/conf.d/agents/references"
+target = "~/.agents/references"
+mode = "symlink-each"
