@@ -1,2 +1,2 @@
 [dotfiles]
-"~/.config/zed/settings.json" = "settings.json"
+"~/.config/zed/settings.json/preferences" = { source = "settings.json", merge = true, format = "jsonc" }
