@@ -1,0 +1,5 @@
+[bootstrap.packages]
+"brew:pi-coding-agent" = "latest"
+
+[dotfiles]
+"~/.pi/agent/settings.json" = "settings.json"

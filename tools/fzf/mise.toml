@@ -1,0 +1,5 @@
+[tools]
+fzf = "latest"
+
+[dotfiles]
+"~/.zsh/fzf.zsh" = "fzf.zsh"

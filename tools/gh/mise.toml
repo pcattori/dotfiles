@@ -1,0 +1,5 @@
+[tools]
+gh = "latest"
+
+[dotfiles]
+"~/.zsh/gh.zsh" = "gh.zsh"

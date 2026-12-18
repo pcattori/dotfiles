@@ -1,0 +1,5 @@
+[tools]
+zoxide = "latest"
+
+[dotfiles]
+"~/.zsh/zoxide.zsh" = "zoxide.zsh"

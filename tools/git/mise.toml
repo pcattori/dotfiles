@@ -1,0 +1,6 @@
+[bootstrap.packages]
+"brew:git" = "latest"
+
+[dotfile_groups.git]
+root = "~/.config/mise/conf.d/git/files"
+target = "~/.config/git"

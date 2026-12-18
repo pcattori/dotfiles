@@ -1,0 +1,9 @@
+[tools]
+neovim = "latest"
+
+[dotfile_groups.nvim]
+root = "~/.config/mise/conf.d/nvim/files"
+target = "~/.config/nvim"
+
+[dotfiles]
+"~/.zsh/nvim.zsh" = "nvim.zsh"
