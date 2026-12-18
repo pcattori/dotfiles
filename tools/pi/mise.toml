@@ -2,4 +2,7 @@
 "brew:pi-coding-agent" = "latest"
 
 [dotfiles]
-"~/.pi/agent/settings.json" = "settings.json"
+# Pi remembers the last model and thinking level selected in the app.
+"~/.pi/agent/settings.json/defaults" = { source = "defaults.json", merge = "missing" }
+# Arrays, including packages, are replaced in full.
+"~/.pi/agent/settings.json/preferences" = { source = "settings.json", merge = true }
