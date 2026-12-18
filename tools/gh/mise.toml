@@ -3,3 +3,4 @@ gh = "latest"
 
 [dotfiles]
 "~/.zsh/gh.zsh" = "gh.zsh"
+"~/.config/gh/config.yml" = "config.yml"

@@ -1,0 +1,9 @@
+version: 1
+aliases:
+  co: pr checkout
+  defaults: >-
+    repo edit
+    --delete-branch-on-merge
+    --enable-rebase-merge
+    --enable-squash-merge
+    --enable-merge-commit=false
