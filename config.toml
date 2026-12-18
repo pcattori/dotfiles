@@ -1,0 +1,23 @@
+[bootstrap.packages]
+"brew:antidote" = "latest"
+"brew-cask:handy" = "latest"
+"brew-cask:t3-code" = "latest"
+"brew-cask:tailscale-app" = "latest"
+"brew:git" = "latest"
+"brew:pi-coding-agent" = "latest"
+"brew:tree" = "latest"
+"brew:typst" = "latest"
+
+[dotfiles]
+"~" = { source = "~/dev/dotfiles/home", mode = "symlink-each" }
+"~/.config/mise/conf.d/agents" = "~/dev/dotfiles/tools/agents"
+"~/.config/mise/conf.d/ast-grep" = "~/dev/dotfiles/tools/ast-grep"
+"~/.config/mise/conf.d/codex" = "~/dev/dotfiles/tools/codex"
+"~/.config/mise/conf.d/fd" = "~/dev/dotfiles/tools/fd"
+"~/.config/mise/conf.d/fzf" = "~/dev/dotfiles/tools/fzf"
+"~/.config/mise/conf.d/gh" = "~/dev/dotfiles/tools/gh"
+"~/.config/mise/conf.d/mise" = "~/dev/dotfiles/tools/mise"
+"~/.config/mise/conf.d/node" = "~/dev/dotfiles/tools/node"
+"~/.config/mise/conf.d/nvim" = "~/dev/dotfiles/tools/nvim"
+"~/.config/mise/conf.d/ripgrep" = "~/dev/dotfiles/tools/ripgrep"
+"~/.config/mise/conf.d/zoxide" = "~/dev/dotfiles/tools/zoxide"
