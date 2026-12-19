@@ -1,3 +1,6 @@
+[bootstrap.packages]
+"brew-cask:ghostty" = "latest"
+
 [dotfile_groups.ghostty]
 root = "~/.config/mise/conf.d/ghostty/files"
 target = "~/.config/ghostty"
