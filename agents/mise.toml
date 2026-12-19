@@ -3,10 +3,9 @@
 "~/.codex/AGENTS.md" = { source = "~/.agents/AGENTS.md", mode = "symlink", depends = ["~/.agents/AGENTS.md"] }
 "~/.pi/agent/AGENTS.md" = { source = "~/.agents/AGENTS.md", mode = "symlink", depends = ["~/.agents/AGENTS.md"] }
 
-[dotfile_groups.agent-skills]
-root = "~/.config/mise/conf.d/agents/skills"
-target = "~/.agents/skills"
-mode = "symlink-each"
+# skills: link each skill folder whole, since Codex and Zed skip a symlinked
+# SKILL.md (openai/codex#31592, zed-industries/zed#64992)
+"~/.agents/skills/*" = { source = "~/.config/mise/conf.d/agents/skills/*", mode = "symlink" }
 
 [dotfile_groups.agent-references]
 root = "~/.config/mise/conf.d/agents/references"
