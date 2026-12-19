@@ -20,9 +20,12 @@ request.
 
 - **PRs are landable chunks:** group commits into one PR, or a sequence or
   stack of PRs where each PR is coherent, passes checks, and leaves the
-  codebase healthy on its own. Avoid splitting so finely that a PR lands unused
-  or half-wired code without a clear reason. State whether each PR bases on the
-  target branch or stacks on an earlier PR.
+  codebase healthy on its own. Each PR should be worth landing even if no
+  subsequent PR lands. Avoid splitting so finely that a PR lands unused or
+  half-wired code without a clear reason. If an indivisible change is too
+  large to review in one PR, consider smaller PRs into a shared feature branch
+  that lands as a whole. State whether each PR bases on the target branch or
+  stacks on an earlier PR.
 - **Commits are reviewable steps:** each commit ships one incremental change a
   reviewer can hold in mind—neither trivial churn nor one mega commit. Load the
   `branch-retell` skill and follow its
