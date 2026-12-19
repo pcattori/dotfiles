@@ -1,0 +1,8 @@
+{
+  "defaultThreadEnvMode": "worktree",
+  "storageCleanup": {
+    "worktreeOnMerge": true
+  },
+  "branchNamePrefix": "",
+  "defaultAutoPull": true
+}

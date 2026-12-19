@@ -1,2 +1,6 @@
 [bootstrap.packages]
 "brew-cask:t3-code" = "latest"
+
+[dotfiles]
+"~/.t3/userdata/settings.json/preferences" = { source = "settings.json", merge = true }
+"~/.t3/userdata/client-settings.json/preferences" = { source = "client-settings.json", merge = true }
