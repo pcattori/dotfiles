@@ -16,7 +16,6 @@
 "~/.config/mise/conf.d/mise" = "~/dev/dotfiles/tools/mise"
 "~/.config/mise/conf.d/node" = "~/dev/dotfiles/tools/node"
 "~/.config/mise/conf.d/nvim" = "~/dev/dotfiles/tools/nvim"
-"~/.config/mise/conf.d/pi" = "~/dev/dotfiles/tools/pi"
 "~/.config/mise/conf.d/ripgrep" = "~/dev/dotfiles/tools/ripgrep"
 "~/.config/mise/conf.d/ssh" = "~/dev/dotfiles/tools/ssh"
 "~/.config/mise/conf.d/tree" = "~/dev/dotfiles/tools/tree"
