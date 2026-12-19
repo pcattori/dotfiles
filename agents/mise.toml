@@ -1,6 +1,7 @@
 [dotfiles]
-"~/.codex/AGENTS.md" = "~/.config/mise/conf.d/agents/AGENTS.md"
-"~/.pi/agent/AGENTS.md" = "~/.config/mise/conf.d/agents/AGENTS.md"
+"~/.agents/AGENTS.md" = "~/.config/mise/conf.d/agents/AGENTS.md"
+"~/.codex/AGENTS.md" = { source = "~/.agents/AGENTS.md", mode = "symlink", depends = ["~/.agents/AGENTS.md"] }
+"~/.pi/agent/AGENTS.md" = { source = "~/.agents/AGENTS.md", mode = "symlink", depends = ["~/.agents/AGENTS.md"] }
 
 [dotfile_groups.agent-skills]
 root = "~/.config/mise/conf.d/agents/skills"
