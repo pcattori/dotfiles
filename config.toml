@@ -20,5 +20,6 @@
 "~/.config/mise/conf.d/ssh" = "~/dev/dotfiles/tools/ssh"
 "~/.config/mise/conf.d/tree" = "~/dev/dotfiles/tools/tree"
 "~/.config/mise/conf.d/typst" = "~/dev/dotfiles/tools/typst"
+"~/.config/mise/conf.d/vite-plus" = "~/dev/dotfiles/tools/vite-plus"
 "~/.config/mise/conf.d/zoxide" = "~/dev/dotfiles/tools/zoxide"
 "~/.config/mise/conf.d/zsh" = "~/dev/dotfiles/tools/zsh"
