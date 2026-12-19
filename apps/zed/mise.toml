@@ -1,2 +1,6 @@
+[bootstrap.packages]
+"brew-cask:zed" = "latest"
+
 [dotfiles]
 "~/.config/zed/settings.json/preferences" = { source = "settings.json", merge = true, format = "jsonc" }
+"~/.zsh/zed.zsh" = "zed.zsh"
