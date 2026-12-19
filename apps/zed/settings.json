@@ -7,12 +7,18 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "auto_install_extensions": {
+    "html": true,
+    "rose-pine-theme": true,
+    "toml": true
+  },
   "cli_default_open_behavior": "existing_window",
   "ui_font_family": "MonoLisa",
   "buffer_font_family": "MonoLisa",
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
+    "anthropic_retention": false,
   },
   "vim_mode": true,
   "icon_theme": {
