@@ -40,3 +40,5 @@
     ff = only
 [fetch]
     prune = true
+[include]
+    path = ~/.config/git/local
